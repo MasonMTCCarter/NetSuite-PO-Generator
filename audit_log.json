@@ -1,5 +1,14 @@
 [
     {
+        "Timestamp": "2026-12-02 13:49:18",
+        "PO Number": "PO2722",
+        "Source": "Confirmation for Your Order PO2722.PDF",
+        "Line Items": 19,
+        "Order Total ($)": 6699.9,
+        "Shipping ($)": 96.45,
+        "Model Used": "gemini-3.5-flash-lite"
+    },
+    {
         "Timestamp": "2026-12-02 13:39:55",
         "PO Number": "PO2730",
         "Source": "Pasted Text",
