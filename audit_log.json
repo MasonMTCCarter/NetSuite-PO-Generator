@@ -1,5 +1,14 @@
 [
     {
+        "Timestamp": "2026-12-07 14:26:22",
+        "PO Number": "PO2780",
+        "Source": "Pasted Text",
+        "Line Items": 3,
+        "Order Total ($)": 313.91,
+        "Shipping ($)": 0.0,
+        "Model Used": "gemini-3.6-flash"
+    },
+    {
         "Timestamp": "2026-12-04 16:04:39",
         "PO Number": "1",
         "Source": "Alro_Quote_120180004.pdf",
